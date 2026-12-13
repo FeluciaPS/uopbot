@@ -161,7 +161,16 @@ global.Officials = {
     },
     nationaldexou: {
         times: [0, 8, 9, 10, 18, 19, 20, 22],
-        formats: ["gen9", "gen9", "gen9", "gen8", "gen8","gen9", "gen8", "gen9"],
+        formats: [
+            "gen9championsnationaldex", 
+            "gen9championsnationaldex", 
+            "gen9", 
+            "gen9championsnationaldex", 
+            "gen9",
+            "gen9championsnationaldex",
+            "gen8",
+            "gen9championsnationaldex"
+        ],
         scrappie: true,
         command: "natdex",
     },
